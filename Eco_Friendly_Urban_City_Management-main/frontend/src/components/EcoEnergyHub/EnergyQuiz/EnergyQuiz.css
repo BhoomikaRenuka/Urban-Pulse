@@ -1,0 +1,147 @@
+.energy-quiz-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.energy-quiz-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.quiz-progress {
+  margin-bottom: 2rem;
+}
+
+.quiz-progress-bar {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.quiz-progress-fill {
+  height: 100%;
+  background-color: #17a2b8;
+  transition: width 0.3s ease;
+}
+
+.quiz-progress-text {
+  display: flex;
+  justify-content: space-between;
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+
+.quiz-question {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.quiz-option {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #dee2e6;
+  background-color: #fff;
+  text-align: left;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.quiz-option:hover:not(:disabled) {
+  background-color: #f8f9fa;
+  border-color: #17a2b8;
+}
+
+.quiz-option.selected {
+  background-color: #17a2b8;
+  color: #fff;
+  border-color: #17a2b8;
+}
+
+.quiz-option.correct {
+  background-color: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+
+.quiz-option.incorrect {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.quiz-explanation {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.quiz-explanation h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.quiz-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.quiz-results {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.quiz-score {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #17a2b8;
+}
+
+.quiz-score-bar {
+  max-width: 400px;
+  margin: 2rem auto;
+}
+
+.quiz-score-fill {
+  height: 12px;
+  background-color: #17a2b8;
+  border-radius: 6px;
+  transition: width 1s ease;
+}
+
+.quiz-message {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .quiz-question {
+    font-size: 1.25rem;
+  }
+  
+  .quiz-option {
+    padding: 0.75rem;
+  }
+  
+  .quiz-results {
+    padding: 2rem 1rem;
+  }
+  
+  .quiz-score {
+    font-size: 1.5rem;
+  }
+}

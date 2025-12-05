@@ -1,0 +1,91 @@
+.carbon-reduction-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.carbon-reduction-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.form-check {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  transition: all 0.2s ease;
+}
+
+.form-check:hover {
+  background-color: rgba(40, 167, 69, 0.05);
+}
+
+.form-check-input:checked ~ .form-check-label {
+  font-weight: 600;
+}
+
+.form-check-input:checked {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.progress {
+  height: 8px;
+  border-radius: 4px;
+}
+
+.progress-bar {
+  background-color: #28a745;
+}
+
+.recommendation-card {
+  transition: transform 0.2s ease;
+}
+
+.recommendation-card:hover {
+  transform: translateY(-5px);
+}
+
+.recommendation-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-right: 1rem;
+}
+
+.recommendation-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.recommendation-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.recommendation-list li:last-child {
+  border-bottom: none;
+}
+
+.custom-radio .form-check-input {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.custom-radio .form-check-label {
+  padding-left: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .carbon-reduction-header h1 {
+    font-size: 1.75rem;
+  }
+  
+  .recommendation-icon {
+    width: 36px;
+    height: 36px;
+  }
+}

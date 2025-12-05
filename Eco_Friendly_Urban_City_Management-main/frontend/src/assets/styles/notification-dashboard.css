@@ -1,0 +1,35 @@
+/* Notification styles for dashboard */
+.notification-wrapper {
+  position: relative;
+  z-index: 1000;
+}
+
+.notification-wrapper .dropdown-toggle::after {
+  display: none;
+}
+
+.notification-wrapper .dropdown-toggle {
+  background: transparent;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.notification-wrapper .dropdown-toggle:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.notification-wrapper .dropdown-toggle:focus {
+  box-shadow: none;
+}
+
+/* Make the notification bell slightly larger in the dashboard */
+.notification-wrapper .dropdown-toggle svg {
+  font-size: 1.5rem;
+}
+
+/* Ensure the notification dropdown appears above other elements */
+.notification-dropdown {
+  z-index: 1050;
+}
